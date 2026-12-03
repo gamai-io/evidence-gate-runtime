@@ -3,7 +3,7 @@
 
 Stdlib only. Env:
   SEARXNG_URL (default http://127.0.0.1:30092)
-  EMBED_URL   (default http://10.0.0.7:8064/v1/embeddings)
+  EMBED_URL   (default http://127.0.0.1:8064/v1/embeddings; set it for a remote host)
   EMBED_MODEL (default bge-m3)
   QDRANT_URL  (default http://127.0.0.1:6333)
   COLLECTION  (default gama_web)
@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 
 SEARXNG = os.environ.get("SEARXNG_URL", "http://127.0.0.1:30092")
-EMBED = os.environ.get("EMBED_URL", "http://10.0.0.7:8064/v1/embeddings")
+EMBED = os.environ.get("EMBED_URL", "http://127.0.0.1:8064/v1/embeddings")
 EMBED_MODEL = os.environ.get("EMBED_MODEL", "bge-m3")
 QDRANT = os.environ.get("QDRANT_URL", "http://127.0.0.1:6333")
 COLL = os.environ.get("COLLECTION", "gama_web")
