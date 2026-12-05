@@ -7,3 +7,8 @@ __pycache__/
 .env
 runtime/keys/
 runtime/ledger.jsonl
+
+# build artifacts
+dist/
+build/
+*.egg-info/
